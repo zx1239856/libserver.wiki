@@ -6,6 +6,10 @@
 + Download and build
 + Set-up guidance
 
+# Problems and Quick Fix
++ Database
++ Network
+
 # Infrastructure
 + Overview
 + Server
