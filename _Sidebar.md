@@ -3,12 +3,12 @@
 + [Interfaces and Screenshots](https://github.com/zx1239856/libserver/wiki/Interfaces-and-Screenshots)
 
 # Build and Configure
-+ Download and build
-+ Set-up guidance
++ [Download and build](https://github.com/zx1239856/libserver/wiki/Download-and-build)
++ [Set-up guidance](https://github.com/zx1239856/libserver/wiki/Set-up-guidance)
 
 # Problems and Quick Fix
-+ Database
-+ Network
++ [Database](https://github.com/zx1239856/libserver/wiki/Database)
++ [Network](https://github.com/zx1239856/libserver/wiki/Network)
 
 # Infrastructure
 + Overview
