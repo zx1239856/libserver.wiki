@@ -34,4 +34,8 @@ templateDir=./template   # 邮件模板所在的目录
 
 ```
 如果是Ubuntu 17.10以及之前的版本，操作就已经完成了，但是对于CentOS或者是Ubuntu 18.04，请参考[Usage](https://github.com/zx1239856/libserver/blob/master/README.md#usage)，将libserver配置成systemd服务。
+
+## 准备好MySQL服务器
+在MySQL服务器新建一个数据库libserver，将[libserver.sql](https://github.com/zx1239856/libserver/blob/master/sql/libserver.sql)用phpMyAdmin导入到你的MySQL服务器中即可初始化数据库结构  
+
 服务器启动的时候很可能会遇到QMySQL driver未加载等问题，请参考[问题解决](https://github.com/zx1239856/libserver/blob/master/README.md#problem-resolutions)，安装旧版本的libmysqlclient库即可。对于Ubuntu 18.04的OpenSSL兼容性问题，也可以通过这个页面解决。
