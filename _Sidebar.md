@@ -11,7 +11,6 @@
 + [Network](https://github.com/zx1239856/libserver/wiki/Network)
 
 # Infrastructure
-+ Overview
-+ Server
-+ Client
-+ Statistics and Collaboration
++ [Overview](https://github.com/zx1239856/libserver/wiki/Overview)
++ [Design Pattern](https://github.com/zx1239856/libserver/wiki/Design-Pattern)
++ [Statistics and Collaboration](https://github.com/zx1239856/libserver/wiki/Statistics-and-Collaboration)
